@@ -1,0 +1,24 @@
+{
+  "name": "local-doubao-chat",
+  "version": "1.0.0",
+  "private": true,
+  "description": "轻量化本地类豆包对话应用 - 个人学习项目",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "concurrently -n server,web -c blue,green \"npm run dev -w @doubao/server\" \"npm run dev -w @doubao/web\"",
+    "dev:server": "npm run dev -w @doubao/server",
+    "dev:web": "npm run dev -w @doubao/web",
+    "build": "npm run build -w @doubao/server && npm run build -w @doubao/web",
+    "typecheck": "npm run typecheck -w @doubao/server && npm run typecheck -w @doubao/web",
+    "start": "npm run start -w @doubao/server"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2",
+    "typescript": "^5.8.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

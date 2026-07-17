@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env
+data/sessions/*.json
+data/knowledge/*.json
+data/vectors/
+*.log
+.DS_Store
+packages/web/dist/
