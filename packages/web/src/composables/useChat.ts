@@ -10,7 +10,7 @@ export function useChat() {
   const messages = ref<ChatMessage[]>([]);
   const isStreaming = ref(false);
   const error = ref<string | null>(null);
-  const useRag = ref(true);
+  const useRag = ref(false);
   const useAgent = ref(false);
   let abortController: AbortController | null = null;
 

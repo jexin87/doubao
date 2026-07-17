@@ -828,7 +828,7 @@ App.vue
 - `messages`
 - `isStreaming`
 - `error`
-- `useRag`，默认 `true`
+- `useRag`，默认 `false`，避免未配置可用 Embedding 服务时阻断普通聊天
 - `useAgent`，默认 `false`
 - 当前 `AbortController`
 
