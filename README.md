@@ -14,6 +14,12 @@
 | Agent 工具 | LangGraph 实现计算器、代码解释器、文档检索 |
 | 三栏布局 | 左侧会话列表、中间聊天、右侧知识库 |
 
+## 深入开发文档
+
+完整的本地开发流程、前后端架构、对话与 SSE 链路、RAG/Agent 实现、API 契约、已知限制和分阶段优化路线，请阅读：
+
+- [开发文档、技术实现与优化路线](docs/DEVELOPMENT_GUIDE.md)
+
 ## 目录结构
 
 ```
@@ -118,6 +124,7 @@ EMBEDDING_MODEL=text-embedding-3-small
 | GET | `/api/sessions` | 获取会话列表 |
 | POST | `/api/sessions` | 新建会话 |
 | GET | `/api/sessions/:id` | 获取会话详情 |
+| PATCH | `/api/sessions/:id` | 更新会话标题 |
 | DELETE | `/api/sessions/:id` | 删除会话 |
 | POST | `/api/chat/stream` | SSE 流式对话 |
 | GET | `/api/knowledge` | 知识库文档列表 |
